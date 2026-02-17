@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyn A. Solitario | Portfolio</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #ffb6d9;
+            color: black;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff1493;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            border: 2px solid #ff1493;
+        }
+
+        h2 {
+            border-bottom: 3px solid #ff1493;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>My Portfolio</h1>
+    <ul>
+        <li><a href="#personal info">Personal Info</a></li>
+        <li><a href="#objective">Objective</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>Hi I'm Analyn</h1>
+</header>
+
+<div class="container">
+
+    <section id="personal info">
+        <h2>Personal Information</h2>
+        <p><strong>Full Name:</strong> Analyn A. Solitario</p>
+        <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+        <p><strong>Year Level:</strong> 3rd Year</p>
+        <p><strong>Address:</strong> Brgy. Sungko, Bantayan, Cebu</p>
+        <p><strong>Email:</strong> solitarioanalyn3@gmail.com</p>
+    </section>
+
+    <section id="objective">
+        <h2>Career Objective</h2>
+        <p>
+            To become a successful IT professional specializing in web and mobile
+            application development. I aim to use my skills and knowledge to
+            create innovative and efficient technology solutions that can help
+            communities and businesses grow.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>JobQuest: Bantayan Island Job Portal</strong></li>
+            <li><strong>Unemployment Data Analytics Website</strong></li>
+            <li><strong>Mobile Application Development Proposal</strong></li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: solitarioanalyn3@gmail.com</p>
+        <p>Location: Brgy. Sungko, Bantayan, Cebu</p>
+        <p>Github: solitarioanalyn3-commits</p>
+    </section>
+
+</div>
+<footer>
+    © 2026 Analyn A. Solitario | Portfolio
+</footer>
+
+</body>
+</html>
